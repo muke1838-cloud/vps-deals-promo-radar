@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:42:00+00:00",
+  "generated_at": "2026-12-17T21:55:06+00:00",
   "locale": "en-US",
   "brand": "vps-deals",
   "config_source": ".ilang/site.ilang",
@@ -41,11 +41,11 @@
       "affiliate_url": null,
       "robots_allowed": true,
       "robots_note": "https://www.contabo.com/robots.txt",
-      "status": "fetch_error",
-      "http_status": 403,
-      "final_url": "https://www.contabo.com/en/vps/",
-      "error": "Forbidden",
-      "offer_count": 0
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://contabo.com/en-us/vps/",
+      "error": null,
+      "offer_count": 3
     },
     {
       "name": "OVHcloud",
@@ -78,13 +78,58 @@
   ],
   "offers": [
     {
+      "id": "1139aecb091c",
+      "provider": "Contabo",
+      "provider_slug": "contabo",
+      "title": "Cloud VPS 4",
+      "offer_url": "https://www.contabo.com/en/vps/",
+      "source_url": "https://www.contabo.com/en/vps/",
+      "fetched_at": "2026-12-17T21:55:06+00:00",
+      "extract_method": "jsonld-aggregateoffer",
+      "status": "active",
+      "price": "6.4",
+      "currency": "EUR",
+      "availability": "InStock",
+      "price_kind": "from"
+    },
+    {
+      "id": "d6f9b30862b6",
+      "provider": "Contabo",
+      "provider_slug": "contabo",
+      "title": "Cloud VPS 4",
+      "offer_url": "https://www.contabo.com/en/vps/",
+      "source_url": "https://www.contabo.com/en/vps/",
+      "fetched_at": "2026-12-17T21:55:06+00:00",
+      "extract_method": "jsonld-aggregateoffer",
+      "status": "active",
+      "price": "7.7",
+      "currency": "USD",
+      "availability": "InStock",
+      "price_kind": "from"
+    },
+    {
+      "id": "8f5868798bef",
+      "provider": "Contabo",
+      "provider_slug": "contabo",
+      "title": "Cloud VPS 4",
+      "offer_url": "https://www.contabo.com/en/vps/",
+      "source_url": "https://www.contabo.com/en/vps/",
+      "fetched_at": "2026-12-17T21:55:06+00:00",
+      "extract_method": "jsonld-aggregateoffer",
+      "status": "active",
+      "price": "6.3",
+      "currency": "GBP",
+      "availability": "InStock",
+      "price_kind": "from"
+    },
+    {
       "id": "30e529326d85",
       "provider": "OVHcloud",
       "provider_slug": "ovhcloud",
       "title": "VPS",
       "offer_url": "https://www.ovhcloud.com/en/vps/",
       "source_url": "https://www.ovhcloud.com/en/vps/",
-      "fetched_at": "2026-12-17T12:42:00+00:00",
+      "fetched_at": "2026-12-17T21:55:06+00:00",
       "extract_method": "jsonld-product",
       "status": "active"
     }
